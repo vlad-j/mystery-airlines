@@ -1,4 +1,4 @@
-const CACHE = 'mystery-airlines-v2';
+const CACHE = 'mystery-airlines-v3';
 const ASSETS = [
   '/mystery-airlines/',
   '/mystery-airlines/index.html',
